@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+
+# Benchmark data is downloaded, never committed
+data/
+*.sqlite
+
+# Secrets
+.env
+
+# OS
+.DS_Store

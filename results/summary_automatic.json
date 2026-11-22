@@ -1,0 +1,334 @@
+{
+  "questions": 269,
+  "answered": 267,
+  "labels": {
+    "correct": 202,
+    "wrong": 57,
+    "failed": 8,
+    "bad_reference": 2
+  },
+  "correct_rate": 0.7566,
+  "quietly_wrong_rate": 0.2135,
+  "failed_rate": 0.03,
+  "wrong_share_of_errors": 0.8769,
+  "unclear_replies": {},
+  "checks": [
+    {
+      "checks": [
+        "empty_or_null"
+      ],
+      "extra_model_calls": 0,
+      "wrong_caught": 6,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.1053,
+      "wrong_caught_ci": [
+        0.0491,
+        0.2112
+      ],
+      "correct_flagged": 12,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.0594,
+      "correct_flagged_ci": [
+        0.0343,
+        0.101
+      ]
+    },
+    {
+      "checks": [
+        "reruns_disagree"
+      ],
+      "extra_model_calls": 2,
+      "wrong_caught": 21,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.3684,
+      "wrong_caught_ci": [
+        0.2552,
+        0.4982
+      ],
+      "correct_flagged": 11,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.0545,
+      "correct_flagged_ci": [
+        0.0307,
+        0.0949
+      ]
+    },
+    {
+      "checks": [
+        "self_review"
+      ],
+      "extra_model_calls": 1,
+      "wrong_caught": 21,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.3684,
+      "wrong_caught_ci": [
+        0.2552,
+        0.4982
+      ],
+      "correct_flagged": 16,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.0792,
+      "correct_flagged_ci": [
+        0.0493,
+        0.1248
+      ]
+    },
+    {
+      "checks": [
+        "round_trip"
+      ],
+      "extra_model_calls": 2,
+      "wrong_caught": 20,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.3509,
+      "wrong_caught_ci": [
+        0.24,
+        0.4806
+      ],
+      "correct_flagged": 26,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.1287,
+      "correct_flagged_ci": [
+        0.0894,
+        0.1819
+      ]
+    },
+    {
+      "checks": [
+        "empty_or_null",
+        "reruns_disagree"
+      ],
+      "extra_model_calls": 2,
+      "wrong_caught": 25,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.4386,
+      "wrong_caught_ci": [
+        0.3177,
+        0.5672
+      ],
+      "correct_flagged": 23,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.1139,
+      "correct_flagged_ci": [
+        0.0771,
+        0.1651
+      ]
+    },
+    {
+      "checks": [
+        "empty_or_null",
+        "self_review"
+      ],
+      "extra_model_calls": 1,
+      "wrong_caught": 23,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.4035,
+      "wrong_caught_ci": [
+        0.2862,
+        0.533
+      ],
+      "correct_flagged": 27,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.1337,
+      "correct_flagged_ci": [
+        0.0935,
+        0.1875
+      ]
+    },
+    {
+      "checks": [
+        "empty_or_null",
+        "round_trip"
+      ],
+      "extra_model_calls": 2,
+      "wrong_caught": 25,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.4386,
+      "wrong_caught_ci": [
+        0.3177,
+        0.5672
+      ],
+      "correct_flagged": 37,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.1832,
+      "correct_flagged_ci": [
+        0.1359,
+        0.2423
+      ]
+    },
+    {
+      "checks": [
+        "reruns_disagree",
+        "self_review"
+      ],
+      "extra_model_calls": 3,
+      "wrong_caught": 33,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.5789,
+      "wrong_caught_ci": [
+        0.4498,
+        0.6981
+      ],
+      "correct_flagged": 23,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.1139,
+      "correct_flagged_ci": [
+        0.0771,
+        0.1651
+      ]
+    },
+    {
+      "checks": [
+        "reruns_disagree",
+        "round_trip"
+      ],
+      "extra_model_calls": 4,
+      "wrong_caught": 31,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.5439,
+      "wrong_caught_ci": [
+        0.4159,
+        0.6663
+      ],
+      "correct_flagged": 36,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.1782,
+      "correct_flagged_ci": [
+        0.1316,
+        0.2368
+      ]
+    },
+    {
+      "checks": [
+        "self_review",
+        "round_trip"
+      ],
+      "extra_model_calls": 3,
+      "wrong_caught": 32,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.5614,
+      "wrong_caught_ci": [
+        0.4328,
+        0.6823
+      ],
+      "correct_flagged": 37,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.1832,
+      "correct_flagged_ci": [
+        0.1359,
+        0.2423
+      ]
+    },
+    {
+      "checks": [
+        "empty_or_null",
+        "reruns_disagree",
+        "self_review"
+      ],
+      "extra_model_calls": 3,
+      "wrong_caught": 34,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.5965,
+      "wrong_caught_ci": [
+        0.467,
+        0.7138
+      ],
+      "correct_flagged": 34,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.1683,
+      "correct_flagged_ci": [
+        0.123,
+        0.226
+      ]
+    },
+    {
+      "checks": [
+        "empty_or_null",
+        "reruns_disagree",
+        "round_trip"
+      ],
+      "extra_model_calls": 4,
+      "wrong_caught": 35,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.614,
+      "wrong_caught_ci": [
+        0.4843,
+        0.7294
+      ],
+      "correct_flagged": 47,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.2327,
+      "correct_flagged_ci": [
+        0.1797,
+        0.2956
+      ]
+    },
+    {
+      "checks": [
+        "empty_or_null",
+        "self_review",
+        "round_trip"
+      ],
+      "extra_model_calls": 3,
+      "wrong_caught": 34,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.5965,
+      "wrong_caught_ci": [
+        0.467,
+        0.7138
+      ],
+      "correct_flagged": 47,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.2327,
+      "correct_flagged_ci": [
+        0.1797,
+        0.2956
+      ]
+    },
+    {
+      "checks": [
+        "reruns_disagree",
+        "self_review",
+        "round_trip"
+      ],
+      "extra_model_calls": 5,
+      "wrong_caught": 38,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.6667,
+      "wrong_caught_ci": [
+        0.5372,
+        0.7751
+      ],
+      "correct_flagged": 44,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.2178,
+      "correct_flagged_ci": [
+        0.1665,
+        0.2797
+      ]
+    },
+    {
+      "checks": [
+        "empty_or_null",
+        "reruns_disagree",
+        "self_review",
+        "round_trip"
+      ],
+      "extra_model_calls": 5,
+      "wrong_caught": 39,
+      "wrong_total": 57,
+      "wrong_caught_rate": 0.6842,
+      "wrong_caught_ci": [
+        0.5552,
+        0.79
+      ],
+      "correct_flagged": 54,
+      "correct_total": 202,
+      "correct_flagged_rate": 0.2673,
+      "correct_flagged_ci": [
+        0.2111,
+        0.3323
+      ]
+    }
+  ]
+}

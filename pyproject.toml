@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quietlywrong"
+version = "0.1.0"
+description = "Which free checks catch text-to-SQL answers that run but are wrong"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Meenal Asesh"}]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["text-to-sql", "nl2sql", "llm evaluation", "data agents", "analytics", "verification", "spider"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/ai-with-md/quietlywrong"
+Issues = "https://github.com/ai-with-md/quietlywrong/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
