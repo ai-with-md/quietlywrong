@@ -16,3 +16,6 @@ data/
 
 # OS
 .DS_Store
+
+# Website built by scripts/build_site.py
+site/
