@@ -15,6 +15,7 @@ keywords = ["text-to-sql", "nl2sql", "llm evaluation", "data agents", "analytics
 
 [project.optional-dependencies]
 dev = ["pytest"]
+site = ["mistune>=3"]
 
 [project.urls]
 Homepage = "https://github.com/ai-with-md/quietlywrong"
