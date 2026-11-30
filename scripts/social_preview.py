@@ -1,8 +1,8 @@
 """Render docs/social-preview.png, the card GitHub shows when the repo is shared.
 
 Same palette as a study page: dark surface, one finding as a number, and where to
-read the rest. Upload it by hand in Settings, General, Social preview, as GitHub
-has no API for it. Run with `python scripts/social_preview.py`.
+read the rest. GitHub has no API for the social preview, so the file is set in the
+repository settings. Run with `python scripts/social_preview.py`.
 """
 
 from pathlib import Path
